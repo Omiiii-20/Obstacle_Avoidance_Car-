@@ -1,0 +1,86 @@
+{
+  "folders": [
+    {
+      "path": "file:///c%3A/Users/LENOVO/workspace_ccstheia/ultrasonic_sensor"
+    }
+  ],
+  "settings": {},
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "sound_sensor",
+        "type": "ccs-debug",
+        "request": "launch",
+        "projectInfo": {
+          "name": "sound_sensor",
+          "resourceId": "/sound_sensor"
+        }
+      },
+      {
+        "name": "motors",
+        "type": "ccs-debug",
+        "request": "launch",
+        "projectInfo": {
+          "name": "motors",
+          "resourceId": "/motors"
+        },
+        "debuggerSettings": {
+          "targetConfigs/MSPM0G3507.ccxml": {
+            "Texas Instruments XDS110 USB Debug Probe/CORTEX_M0P": {
+              "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+            }
+          }
+        }
+      },
+      {
+        "name": "2_sensors",
+        "type": "ccs-debug",
+        "request": "launch",
+        "projectInfo": {
+          "name": "2_sensors",
+          "resourceId": "/2_sensors"
+        },
+        "debuggerSettings": {
+          "targetConfigs/MSPM0G3507.ccxml": {
+            "Texas Instruments XDS110 USB Debug Probe/CORTEX_M0P": {
+              "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+            }
+          }
+        }
+      },
+      {
+        "name": "rotates",
+        "type": "ccs-debug",
+        "request": "launch",
+        "projectInfo": {
+          "name": "rotates",
+          "resourceId": "/rotates"
+        },
+        "debuggerSettings": {
+          "targetConfigs/MSPM0G3507.ccxml": {
+            "Texas Instruments XDS110 USB Debug Probe/CORTEX_M0P": {
+              "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+            }
+          }
+        }
+      },
+      {
+        "name": "twosensors",
+        "type": "ccs-debug",
+        "request": "launch",
+        "projectInfo": {
+          "name": "twosensors",
+          "resourceId": "/twosensors"
+        },
+        "debuggerSettings": {
+          "targetConfigs/MSPM0G3507.ccxml": {
+            "Texas Instruments XDS110 USB Debug Probe/CORTEX_M0P": {
+              "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
